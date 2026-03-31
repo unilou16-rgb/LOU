@@ -1,0 +1,5 @@
+{
+  "name": "LOU Voice Agent",
+  "description": "A professional multilingual voice agent for Lou Grondin's portfolio, powered by Gemini Live API.",
+  "requestFramePermissions": ["microphone"]
+}
